@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta charset="UTF-8"><title>Новий пост</title></head>
+<body>
+  <h1>Новий пост</h1>
+  <form action="/add-post" method="POST">
+    <input name="title" placeholder="Заголовок" required><br>
+    <textarea name="description" placeholder="Опис" required></textarea><br>
+    <input name="author" placeholder="Автор" required><br>
+    <button>Зберегти</button>
+  </form>
+  <a href="/posts">Назад</a>
+</body>
+</html>

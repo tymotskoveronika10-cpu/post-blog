@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta charset="UTF-8"><title>Пости</title></head>
+<body>
+  <h1>Усі пости</h1>
+  <a href="/add-post">+ Новий пост</a>
+  <% posts.forEach(post => { %>
+    <div>
+      <h3><%= post.title %></h3>
+      <p><%= post.description %></p>
+      <small>Автор: <%= post.author %></small><br>
+      <a href="/edit-post/<%= post._id %>">Редагувати</a>
+      <form action="/delete-post/<%= post._id %>" method="POST" style="display:inline">
+        <button>Видалити</button>
+      </form>
+    </div>
+  <% }) %>
+</body>
+</html>

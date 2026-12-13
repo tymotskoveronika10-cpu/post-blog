@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta charset="UTF-8"><title>Редагувати пост</title></head>
+<body>
+  <h1>Редагувати пост</h1>
+  <form action="/edit-post/<%= post._id %>" method="POST">
+    <input name="title" value="<%= post.title %>" required><br>
+    <textarea name="description" required><%= post.description %></textarea><br>
+    <input name="author" value="<%= post.author %>" required><br>
+    <button>Зберегти зміни</button>
+  </form>
+  <a href="/posts">Назад</a>
+</body>
+</html>
